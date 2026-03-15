@@ -1,2 +1,15 @@
-# todo-list
-A small Python project that allows users to add, view, and remove tasks from a to-do list. Built as practice while learning Python.
+# To-Do List
+
+A simple Python program to manage tasks.
+
+## Features
+
+- Add tasks
+- Show tasks
+- Remove tasks
+
+## How to run
+
+Run:
+
+python todo.py
